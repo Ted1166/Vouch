@@ -1,0 +1,25 @@
+[
+    {
+        "slug": "acme-supplies",
+        "displayName": "Acme Supplies",
+        "aliases": [
+            "Acme Supplies Ltd",
+            "ACME Supplies Limited",
+            "Acme"
+        ],
+        "domains": [
+            "acme-supplies.example"
+        ]
+    },
+    {
+        "slug": "northwind-logistics",
+        "displayName": "Northwind Logistics",
+        "aliases": [
+            "Northwind Logistics Inc",
+            "Northwind"
+        ],
+        "domains": [
+            "northwind-logistics.example"
+        ]
+    }
+]
